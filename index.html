@@ -384,7 +384,6 @@
 
     pdfInput.onchange = async function() {
       if (pdfInput.files.length > 0) {
-        // Gửi file lên backend để lấy nội dung các trang
         const formData = new FormData();
         formData.append('file', pdfInput.files[0]);
         progressBar.style.display = 'block';
